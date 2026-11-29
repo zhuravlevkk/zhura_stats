@@ -1,0 +1,33 @@
+name: PTR test package
+on:
+  push:
+    branches: ['compat/12.1.7']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p staging/ZhuraStats
+          git ls-files -z | while IFS= read -r -d '' f; do
+            case "$f" in
+              *.lua|*.xml|*.toc|Media/*|Libs/*|LICENSE*) ;;
+              *) continue ;;
+            esac
+            case "$f" in tests/*|test/*|spec/*|.github/*) continue ;; esac
+            mkdir -p "staging/ZhuraStats/$(dirname "$f")"
+            cp "$f" "staging/ZhuraStats/$f"
+          done
+          test -f staging/ZhuraStats/ZhuraStats.toc
+          cd staging
+          zip -qr ../ZhuraStats-PTR.zip ZhuraStats
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ZhuraStats-PTR
+          path: ZhuraStats-PTR.zip
+          if-no-files-found: error
