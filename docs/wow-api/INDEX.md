@@ -1,7 +1,7 @@
-# WoW API Index (build 12.1.5.70961)
+# WoW API Index (build 12.1.7.71138)
 
-Generated from a `wow-ui-source` clone on 2026-11-30 10:46 UTC.
-Systems: 603 | Functions/events: 10380 | Conditionally-secret entries: 306
+Generated from a `wow-ui-source` clone on 2026-12-01 18:17 UTC.
+Systems: 629 | Functions/events: 10756 | Conditionally-secret entries: 325
 
 Regenerate with `python scripts/gen_api_index.py`.
 
@@ -19,35 +19,37 @@ Regenerate with `python scripts/gen_api_index.py`.
 - **AbbreviateConfig** (3) -- `AbbreviateConfigAPIDocumentation.lua`
 - **AbbreviatedNumberFormatter** (7) -- `AbbreviatedNumberFormatterAPIDocumentation.lua`
 - **AccessibilityOptions** (1) -- `AccessibilityOptionsDocumentation.lua`
-- **AccountConstants** (12) -- `AccountConstantsDocumentation.lua`
+- **AccountConstants** (13) -- `AccountConstantsDocumentation.lua`
 - **AccountInfo** (4) -- `AccountInfoDocumentation.lua`
 - **AccountStore** (20) -- `AccountStoreDocumentation.lua`
 - **AchievementInfo** (18) -- `AchievementInfoDocumentation.lua`
 - **AchievementTelemetry** (4) -- `AchievementTelemetryDocumentation.lua`
 - **Action** (1) -- `ActionDocumentation.lua`
-- **ActionBarFrame** (87) -- 5 secret -- `ActionBarFrameDocumentation.lua`
+- **ActionBarFrame** (99) -- 5 secret -- `ActionBarFrameDocumentation.lua`
 - **ActionBarShared** (2) -- `ActionBarSharedDocumentation.lua`
+- **AddOnConstants** (2) -- `AddOnConstantsDocumentation.lua`
 - **AddOnProfiler** (15) -- `AddOnProfilerDocumentation.lua`
 - **AddOnProfilerConstants** (2) -- `AddOnProfilerConstantsDocumentation.lua`
-- **AddOns** (37) -- `AddOnsDocumentation.lua`
+- **AddOns** (35) -- `AddOnsDocumentation.lua`
 - **AdventureJournal** (15) -- `AdventureJournalDocumentation.lua`
 - **AdventureMap** (12) -- `AdventureMapDocumentation.lua`
 - **AlliedRacesFrame** (7) -- `AlliedRacesFrameDocumentation.lua`
 - **AnimaDiversionUI** (15) -- `AnimaDiversionUIDocumentation.lua`
 - **AppearanceSource** (1) -- `AppearanceSourceDocumentation.lua`
 - **ArdenwealdGardening** (4) -- `ArdenwealdGardeningDocumentation.lua`
-- **AreaPoiInfo** (11) -- `AreaPoiInfoDocumentation.lua`
+- **AreaPoiInfo** (12) -- `AreaPoiInfoDocumentation.lua`
 - **ArrowCalloutConstants** (2) -- `ArrowCalloutConstantsDocumentation.lua`
 - **ArtifactUI** (80) -- `ArtifactUIDocumentation.lua`
 - **AssistedCombat** (6) -- `AssistedCombatDocumentation.lua`
 - **AsyncAssistActionsConstants** (1) -- `AsyncAssistActionsConstantsDocumentation.lua`
-- **AuctionHouse** (149) -- `AuctionHouseDocumentation.lua`
+- **AuctionHouse** (151) -- `AuctionHouseDocumentation.lua`
 - **AuctionHouseConstants** (1) -- `AuctionHouseConstantsDocumentation.lua`
 - **AuctionHouseEnums** (8) -- `AuctionHouseEnumsDocumentation.lua`
 - **AuraContainerShared** (3) -- `AuraContainerSharedDocumentation.lua`
 - **AuraContainerUtil** (26) -- `AuraContainerUtilDocumentation.lua`
 - **AutoComplete** (6) -- `AutoCompleteDocumentation.lua`
 - **AutoCompleteShared** (2) -- `AutoCompleteSharedDocumentation.lua`
+- **AutoLoot** (2) -- `AutoLootDocumentation.lua`
 - **AzeriteConstants** (1) -- `AzeriteConstantsDocumentation.lua`
 - **AzeriteEmpoweredItem** (26) -- `AzeriteEmpoweredItemDocumentation.lua`
 - **AzeriteEssence** (32) -- `AzeriteEssenceDocumentation.lua`
@@ -55,27 +57,28 @@ Regenerate with `python scripts/gen_api_index.py`.
 - **BNetOutage** (3) -- `BNetOutageDocumentation.lua`
 - **BagConstants** (2) -- `BagConstantsDocumentation.lua`
 - **BagIndexConstants** (2) -- `BagIndexConstantsDocumentation.lua`
-- **Bank** (34) -- `BankDocumentation.lua`
+- **Bank** (37) -- `BankDocumentation.lua`
 - **BarberShop** (37) -- `BarberShopDocumentation.lua`
 - **BarberShopInternal** (2) -- `BarberShopInternalDocumentation.lua`
 - **Base** (1) -- `BaseDocumentation.lua`
-- **BattleNet** (35) -- `BattleNetDocumentation.lua`
+- **BattleNet** (42) -- `BattleNetDocumentation.lua`
 - **BattleNetShared** (2) -- `BattleNetSharedDocumentation.lua`
 - **BattlePet** (27) -- `BattlePetDocumentation.lua`
 - **BattlePetConstants** (4) -- `BattlePetConstantsDocumentation.lua`
 - **BattlepayConstants** (8) -- `BattlepayConstantsDocumentation.lua`
 - **BehavioralMessaging** (3) -- `BehavioralMessagingDocumentation.lua`
 - **BlackMarketInfo** (8) -- `BlackMarketInfoDocumentation.lua`
+- **BlizzCon2026** (8) -- `BlizzCon2026Documentation.lua`
 - **BountyShared** (1) -- `BountySharedDocumentation.lua`
 - **Browser** (9) -- `BrowserDocumentation.lua`
-- **Build** (13) -- `BuildDocumentation.lua`
-- **CVar** (16) -- `CVarDocumentation.lua`
+- **Build** (15) -- `BuildDocumentation.lua`
+- **CVar** (18) -- `CVarDocumentation.lua`
 - **Calendar** (116) -- 4 secret -- `CalendarDocumentation.lua`
 - **CalendarConstants** (19) -- `CalendarConstantsDocumentation.lua`
-- **Camera** (3) -- `CameraDocumentation.lua`
+- **Camera** (4) -- `CameraDocumentation.lua`
 - **CameraConstants** (1) -- `CameraConstantsDocumentation.lua`
-- **CatalogShop** (70) -- `CatalogShopDocumentation.lua`
-- **CatalogShopConstants** (1) -- `CatalogShopConstantsDocumentation.lua`
+- **CatalogShop** (78) -- `CatalogShopDocumentation.lua`
+- **CatalogShopConstants** (8) -- `CatalogShopConstantsDocumentation.lua`
 - **ChallengeModeInfo** (51) -- `ChallengeModeInfoDocumentation.lua`
 - **CharacterCreationConstants** (3) -- `CharacterCreationConstantsDocumentation.lua`
 - **CharacterCustomizationShared** (9) -- `CharacterCustomizationSharedDocumentation.lua`
@@ -83,7 +86,7 @@ Regenerate with `python scripts/gen_api_index.py`.
 - **CharacterServicesConstants** (2) -- `CharacterServicesConstantsDocumentation.lua`
 - **ChatBubbles** (2) -- `ChatBubblesDocumentation.lua`
 - **ChatConstants** (16) -- `ChatConstantsDocumentation.lua`
-- **ChatInfo** (149) -- 50 secret -- `ChatInfoDocumentation.lua`
+- **ChatInfo** (150) -- 50 secret -- `ChatInfoDocumentation.lua`
 - **ChatShared** (1) -- `ChatSharedDocumentation.lua`
 - **ChromieTimeUI** (6) -- `ChromieTimeUIDocumentation.lua`
 - **Cinematic** (14) -- `CinematicDocumentation.lua`
@@ -94,7 +97,7 @@ Regenerate with `python scripts/gen_api_index.py`.
 - **ClassTrial** (3) -- `ClassTrialDocumentation.lua`
 - **ClickBindings** (11) -- `ClickBindingsDocumentation.lua`
 - **ClickBindingsConstants** (3) -- `ClickBindingsConstantsDocumentation.lua`
-- **Client** (11) -- `ClientDocumentation.lua`
+- **Client** (13) -- `ClientDocumentation.lua`
 - **ClientScene** (5) -- `ClientSceneDocumentation.lua`
 - **ClientSettings** (1) -- `ClientSettingsDocumentation.lua`
 - **Club** (140) -- 13 secret -- `ClubDocumentation.lua`
@@ -138,9 +141,9 @@ Regenerate with `python scripts/gen_api_index.py`.
 - **CraftingOrderUIConstants** (3) -- `CraftingOrderUIConstantsDocumentation.lua`
 - **CraftingOrderUIShared** (16) -- `CraftingOrderUISharedDocumentation.lua`
 - **CreatureInfo** (14) -- `CreatureInfoDocumentation.lua`
-- **CurrencyConstants** (11) -- `CurrencyConstantsDocumentation.lua`
+- **CurrencyConstants** (13) -- `CurrencyConstantsDocumentation.lua`
 - **CurrencyConstants_Mainline** (1) -- `CurrencyConstants_MainlineDocumentation.lua`
-- **CurrencyInfo** (58) -- `CurrencyInfoDocumentation.lua`
+- **CurrencyInfo** (59) -- `CurrencyInfoDocumentation.lua`
 - **Cursor** (6) -- `CursorDocumentation.lua`
 - **CursorConst** (5) -- `CursorConstDocumentation.lua`
 - **CursorUtil** (2) -- `CursorUtilDocumentation.lua`
@@ -148,25 +151,26 @@ Regenerate with `python scripts/gen_api_index.py`.
 - **DamageConstants** (6) -- `DamageConstantsDocumentation.lua`
 - **DamageMeter** (18) -- 4 secret -- `DamageMeterDocumentation.lua`
 - **DamageMeterConstants** (7) -- `DamageMeterConstantsDocumentation.lua`
-- **DateAndTime** (12) -- `DateAndTimeDocumentation.lua`
+- **DateAndTime** (14) -- `DateAndTimeDocumentation.lua`
 - **DeathAlert** (2) -- `DeathAlertDocumentation.lua`
 - **DeathInfo** (23) -- `DeathInfoDocumentation.lua`
 - **DeathRecap** (6) -- `DeathRecapDocumentation.lua`
+- **DeathRecapConstants** (1) -- `DeathRecapConstantsDocumentation.lua`
 - **DebugToggle** (10) -- `DebugToggleDocumentation.lua`
 - **DelvesConstants** (9) -- `DelvesConstantsDocumentation.lua`
-- **DelvesUI** (52) -- `DelvesUIDocumentation.lua`
-- **Discord** (27) -- `DiscordDocumentation.lua`
-- **DiscordConstants** (4) -- `DiscordConstantsDocumentation.lua`
-- **DuelInfo** (6) -- `DuelInfoDocumentation.lua`
+- **DelvesUI** (58) -- `DelvesUIDocumentation.lua`
+- **Discord** (28) -- `DiscordDocumentation.lua`
+- **DiscordConstants** (10) -- `DiscordConstantsDocumentation.lua`
+- **DistrictConstants** (1) -- `DistrictConstantsDocumentation.lua`
+- **DuelInfo** (7) -- `DuelInfoDocumentation.lua`
 - **DungeonEncounterConstants** (3) -- `DungeonEncounterConstantsDocumentation.lua`
 - **DurationTextBindingObject** (31) -- `DurationTextBindingObjectAPIDocumentation.lua`
 - **DurationTextBindingShared** (4) -- `DurationTextBindingSharedDocumentation.lua`
 - **DurationUtil** (4) -- `DurationUtilDocumentation.lua`
 - **DyeColorInfo** (11) -- `DyeColorInfoDocumentation.lua`
 - **DyeColorInfoShared** (2) -- `DyeColorInfoSharedDocumentation.lua`
-- **EditModeManager** (18) -- `EditModeManagerDocumentation.lua`
-- **EditModeManagerConstants** (62) -- `EditModeManagerConstantsDocumentation.lua`
-- **EditModeManagerConstants_Mainline** (1) -- `EditModeManagerConstants_MainlineDocumentation.lua`
+- **EditModeManager** (19) -- `EditModeManagerDocumentation.lua`
+- **EditModeManagerConstants** (71) -- `EditModeManagerConstantsDocumentation.lua`
 - **EncodingUtil** (16) -- `EncodingUtilDocumentation.lua`
 - **EncodingUtilConstants** (1) -- `EncodingUtilConstantsDocumentation.lua`
 - **EncounterEvents** (9) -- `EncounterEventsDocumentation.lua`
@@ -182,13 +186,14 @@ Regenerate with `python scripts/gen_api_index.py`.
 - **EventSchedulerConstants** (1) -- `EventSchedulerConstantsDocumentation.lua`
 - **EventSchedulerUI** (16) -- `EventSchedulerUIDocumentation.lua`
 - **EventUtils** (3) -- `EventUtilsDocumentation.lua`
-- **Expansion** (31) -- `ExpansionDocumentation.lua`
+- **Expansion** (33) -- `ExpansionDocumentation.lua`
 - **ExpansionConstants** (1) -- `ExpansionConstantsDocumentation.lua`
 - **ExpansionInfo** (4) -- `ExpansionInfoDocumentation.lua`
 - **ExpansionLandingPageConstants** (1) -- `ExpansionLandingPageConstantsDocumentation.lua`
 - **ExpansionLevelConstants** (1) -- `ExpansionLevelConstantsDocumentation.lua`
 - **ExpansionTrial** (3) -- `ExpansionTrialDocumentation.lua`
-- **ExternalEventURL** (5) -- `ExternalEventURLDocumentation.lua`
+- **ExternalEventURL** (7) -- `ExternalEventURLDocumentation.lua`
+- **Flyout** (9) -- `FlyoutDocumentation.lua`
 - **FogOfWar** (5) -- `FogOfWarDocumentation.lua`
 - **Font** (7) -- `FontDocumentation.lua`
 - **ForbiddenAspectConstants** (1) -- `ForbiddenAspectConstantsDocumentation.lua`
@@ -201,7 +206,7 @@ Regenerate with `python scripts/gen_api_index.py`.
 - **FrameAPIFogOfWarFrame** (13) -- `FrameAPIFogOfWarFrameDocumentation.lua`
 - **FrameAPIModelSceneFrame** (48) -- `FrameAPIModelSceneFrameDocumentation.lua`
 - **FrameAPIModelSceneFrameActor** (32) -- `FrameAPIModelSceneFrameActorDocumentation.lua`
-- **FrameAPIModelSceneFrameActorBase** (50) -- `FrameAPIModelSceneFrameActorBaseDocumentation.lua`
+- **FrameAPIModelSceneFrameActorBase** (53) -- `FrameAPIModelSceneFrameActorBaseDocumentation.lua`
 - **FrameAPIModelSceneFrameShared** (1) -- `FrameAPIModelSceneFrameSharedDocumentation.lua`
 - **FrameAPINamePlate** (8) -- `FrameAPINamePlateDocumentation.lua`
 - **FrameAPIQuestPOI** (4) -- `FrameAPIQuestPOIDocumentation.lua`
@@ -212,17 +217,20 @@ Regenerate with `python scripts/gen_api_index.py`.
 - **FrameAPITooltip** (10) -- `FrameAPITooltipDocumentation.lua`
 - **FrameAPIUnitPositionFrame** (13) -- `FrameAPIUnitPositionFrameDocumentation.lua`
 - **FrameScript** (45) -- `FrameScriptDocumentation.lua`
-- **FriendList** (62) -- `FriendListDocumentation.lua`
+- **FriendList** (65) -- `FriendListDocumentation.lua`
 - **GARRISON_FOLLOWER_TYPEConstants** (1) -- `GARRISON_FOLLOWER_TYPEConstantsDocumentation.lua`
 - **GARRISON_TYPEConstants** (1) -- `GARRISON_TYPEConstantsDocumentation.lua`
 - **GMTicketInfo** (9) -- `GMTicketInfoDocumentation.lua`
 - **GameCursor** (20) -- `GameCursorDocumentation.lua`
 - **GameError** (3) -- `GameErrorDocumentation.lua`
-- **GamePad** (38) -- `GamePadDocumentation.lua`
+- **GameModeExpBarUI** (5) -- `GameModeExpBarUIDocumentation.lua`
+- **GamePad** (41) -- `GamePadDocumentation.lua`
 - **GamePadConst** (1) -- `GamePadConstDocumentation.lua`
-- **GameRules** (29) -- `GameRulesDocumentation.lua`
-- **GameRulesConstants** (3) -- `GameRulesConstantsDocumentation.lua`
+- **GameRules** (48) -- `GameRulesDocumentation.lua`
+- **GameRulesConstants** (4) -- `GameRulesConstantsDocumentation.lua`
 - **GameUI** (3) -- `GameUIDocumentation.lua`
+- **GamepadTargeting** (5) -- `GamepadTargetingDocumentation.lua`
+- **GamepadUI** (11) -- `GamepadUIDocumentation.lua`
 - **GarrisonConstants** (23) -- `GarrisonConstantsDocumentation.lua`
 - **GarrisonInfo** (126) -- `GarrisonInfoDocumentation.lua`
 - **GarrisonShared** (6) -- `GarrisonSharedDocumentation.lua`
@@ -232,9 +240,9 @@ Regenerate with `python scripts/gen_api_index.py`.
 - **GossipInfo** (38) -- `GossipInfoDocumentation.lua`
 - **GuildBank** (12) -- `GuildBankDocumentation.lua`
 - **GuildConstants** (1) -- `GuildConstantsDocumentation.lua`
-- **GuildInfo** (70) -- 1 secret -- `GuildInfoDocumentation.lua`
+- **GuildInfo** (75) -- 1 secret -- `GuildInfoDocumentation.lua`
 - **GuildInfoShared** (1) -- `GuildInfoSharedDocumentation.lua`
-- **HeirloomInfo** (10) -- `HeirloomInfoDocumentation.lua`
+- **HeirloomInfo** (11) -- `HeirloomInfoDocumentation.lua`
 - **HouseEditorUI** (15) -- `HouseEditorUIDocumentation.lua`
 - **HouseExteriorConstants** (7) -- `HouseExteriorConstantsDocumentation.lua`
 - **HouseExteriorUI** (33) -- `HouseExteriorUIDocumentation.lua`
@@ -261,8 +269,9 @@ Regenerate with `python scripts/gen_api_index.py`.
 - **ImmersiveInteractionManager** (4) -- `ImmersiveInteractionManagerDocumentation.lua`
 - **InGameNavigation** (12) -- `InGameNavigationDocumentation.lua`
 - **IncomingSummon** (4) -- `IncomingSummonDocumentation.lua`
-- **Input** (32) -- `InputDocumentation.lua`
-- **InputConstants** (1) -- `InputConstantsDocumentation.lua`
+- **Input** (35) -- `InputDocumentation.lua`
+- **InputConstants** (2) -- `InputConstantsDocumentation.lua`
+- **InputInterfaceStyle** (2) -- `InputInterfaceStyleDocumentation.lua`
 - **Instance** (22) -- `InstanceDocumentation.lua`
 - **InstanceEncounter** (11) -- `InstanceEncounterDocumentation.lua`
 - **InstanceLeaverInfo** (3) -- `InstanceLeaverInfoDocumentation.lua`
@@ -272,8 +281,8 @@ Regenerate with `python scripts/gen_api_index.py`.
 - **InvasionInfo** (6) -- `InvasionInfoDocumentation.lua`
 - **IslandsInfo** (2) -- `IslandsInfoDocumentation.lua`
 - **IslandsQueueUI** (10) -- `IslandsQueueUIDocumentation.lua`
-- **Item** (140) -- `ItemDocumentation.lua`
-- **ItemConstants** (30) -- `ItemConstantsDocumentation.lua`
+- **Item** (144) -- `ItemDocumentation.lua`
+- **ItemConstants** (35) -- `ItemConstantsDocumentation.lua`
 - **ItemConstants_Mainline** (4) -- `ItemConstants_MainlineDocumentation.lua`
 - **ItemInteractionUI** (16) -- `ItemInteractionUIDocumentation.lua`
 - **ItemQualities** (1) -- `ItemQualitiesDocumentation.lua`
@@ -281,9 +290,12 @@ Regenerate with `python scripts/gen_api_index.py`.
 - **ItemText** (5) -- `ItemTextDocumentation.lua`
 - **ItemUpgrade** (27) -- `ItemUpgradeDocumentation.lua`
 - **KeyBindings** (21) -- `KeyBindingsDocumentation.lua`
-- **LFGConstants** (10) -- `LFGConstantsDocumentation.lua`
-- **LFGInfo** (57) -- `LFGInfoDocumentation.lua`
-- **LFGListInfo** (80) -- 5 secret -- `LFGListInfoDocumentation.lua`
+- **LFGConstants** (11) -- `LFGConstantsDocumentation.lua`
+- **LFGInfo** (58) -- `LFGInfoDocumentation.lua`
+- **LFGListInfo** (81) -- 5 secret -- `LFGListInfoDocumentation.lua`
+- **LFGListRoles** (5) -- `LFGListRolesDocumentation.lua`
+- **LegacyConstants** (2) -- `LegacyConstantsDocumentation.lua`
+- **LegacySystem** (8) -- `LegacySystemDocumentation.lua`
 - **LegendaryCrafting** (25) -- `LegendaryCraftingDocumentation.lua`
 - **LegendaryCraftingTypes** (7) -- `LegendaryCraftingTypesDocumentation.lua`
 - **LevelConstants** (1) -- `LevelConstantsDocumentation.lua`
@@ -295,16 +307,18 @@ Regenerate with `python scripts/gen_api_index.py`.
 - **LobbyMatchmakerInfo** (16) -- `LobbyMatchmakerInfoDocumentation.lua`
 - **Locale** (7) -- `LocaleDocumentation.lua`
 - **Localization** (13) -- `LocalizationDocumentation.lua`
-- **LocalizationShared** (4) -- `LocalizationSharedDocumentation.lua`
+- **LocalizationShared** (5) -- `LocalizationSharedDocumentation.lua`
 - **Log** (5) -- `LogDocumentation.lua`
 - **LogConstants** (1) -- `LogConstantsDocumentation.lua`
 - **LogicConstants** (3) -- `LogicConstantsDocumentation.lua`
 - **Loot** (40) -- `LootDocumentation.lua`
-- **LootConstants** (4) -- `LootConstantsDocumentation.lua`
+- **LootConstants** (3) -- `LootConstantsDocumentation.lua`
+- **LootConstants_Mainline** (3) -- `LootConstants_MainlineDocumentation.lua`
+- **LootFrame** (2) -- `LootFrameDocumentation.lua`
 - **LootHistory** (16) -- `LootHistoryDocumentation.lua`
 - **LootJournal** (6) -- `LootJournalDocumentation.lua`
 - **LoreText** (4) -- `LoreTextDocumentation.lua`
-- **LossOfControl** (13) -- 1 secret -- `LossOfControlDocumentation.lua`
+- **LossOfControl** (13) -- 2 secret -- `LossOfControlDocumentation.lua`
 - **LossOfControlConstants** (1) -- `LossOfControlConstantsDocumentation.lua`
 - **LuaColorCurveObject** (13) -- `LuaColorCurveObjectAPIDocumentation.lua`
 - **LuaCurveObject** (11) -- `LuaCurveObjectAPIDocumentation.lua`
@@ -321,27 +335,30 @@ Regenerate with `python scripts/gen_api_index.py`.
 - **LuaValuePredicates** (1) -- `LuaValuePredicatesDocumentation.lua`
 - **MacOptions** (11) -- `MacOptionsDocumentation.lua`
 - **MacroConstants** (1) -- `MacroConstantsDocumentation.lua`
-- **MailInfo** (19) -- `MailInfoDocumentation.lua`
-- **MajorFactions** (22) -- `MajorFactionsDocumentation.lua`
+- **MailInfo** (21) -- `MailInfoDocumentation.lua`
+- **MajorFactions** (25) -- `MajorFactionsDocumentation.lua`
 - **MajorFactionsConstants** (3) -- `MajorFactionsConstantsDocumentation.lua`
 - **Map** (54) -- `MapDocumentation.lua`
 - **MapConstants** (6) -- `MapConstantsDocumentation.lua`
 - **MapExploration** (6) -- `MapExplorationDocumentation.lua`
+- **MawBuffs** (3) -- `MawBuffsDocumentation.lua`
 - **MerchantFrame** (13) -- `MerchantFrameDocumentation.lua`
 - **Minimap** (30) -- `MinimapDocumentation.lua`
 - **MinimapConstants** (1) -- `MinimapConstantsDocumentation.lua`
-- **MinimapFrame** (30) -- `MinimapFrameAPIDocumentation.lua`
+- **MinimapFrame** (31) -- `MinimapFrameAPIDocumentation.lua`
 - **MirrorTimer** (4) -- `MirrorTimerDocumentation.lua`
 - **ModelAnimationShared** (1) -- `ModelAnimationSharedDocumentation.lua`
 - **MoneyConstants** (2) -- `MoneyConstantsDocumentation.lua`
 - **MountConstants** (3) -- `MountConstantsDocumentation.lua`
-- **MountJournal** (56) -- `MountJournalDocumentation.lua`
+- **MountJournal** (58) -- `MountJournalDocumentation.lua`
 - **Movie** (7) -- `MovieDocumentation.lua`
 - **MythicPlusInfo** (30) -- `MythicPlusInfoDocumentation.lua`
 - **MythicPlusInfoShared** (4) -- `MythicPlusInfoSharedDocumentation.lua`
+- **NameGenConstants** (1) -- `NameGenConstantsDocumentation.lua`
 - **NamePlate** (5) -- `NamePlateDocumentation.lua`
 - **NamePlateConstants** (11) -- `NamePlateConstantsDocumentation.lua`
 - **NamePlateManager** (12) -- `NamePlateManagerDocumentation.lua`
+- **NameUtil** (2) -- `NameUtilDocumentation.lua`
 - **NeighborhoodInitiative** (34) -- `NeighborhoodInitiativeDocumentation.lua`
 - **NeighborhoodInitiativesConstants** (8) -- `NeighborhoodInitiativesConstantsDocumentation.lua`
 - **NewItems** (4) -- `NewItemsDocumentation.lua`
@@ -350,20 +367,22 @@ Regenerate with `python scripts/gen_api_index.py`.
 - **NumericRuleFormatterShared** (3) -- `NumericRuleFormatterSharedDocumentation.lua`
 - **Os** (3) -- `OsDocumentation.lua`
 - **PVPMgrConstants** (1) -- `PVPMgrConstantsDocumentation.lua`
-- **PaperDollInfo** (48) -- `PaperDollInfoDocumentation.lua`
+- **PaperDollInfo** (49) -- `PaperDollInfoDocumentation.lua`
 - **ParentalControls** (2) -- `ParentalControlsDocumentation.lua`
 - **PartyConstants** (4) -- `PartyConstantsDocumentation.lua`
-- **PartyInfo** (88) -- 1 secret -- `PartyInfoDocumentation.lua`
+- **PartyInfo** (89) -- 1 secret -- `PartyInfoDocumentation.lua`
+- **PartyInfoSystemStatus** (4) -- `PartyInfoSystemStatusDocumentation.lua`
 - **PartyPoseUI** (7) -- `PartyPoseUIDocumentation.lua`
 - **PartyPoseUIConstants** (1) -- `PartyPoseUIConstantsDocumentation.lua`
 - **Performance** (10) -- `PerformanceDocumentation.lua`
 - **PerksActivities** (22) -- `PerksActivitiesDocumentation.lua`
 - **PerksProgram** (46) -- `PerksProgramDocumentation.lua`
 - **PerksVendorConstants** (3) -- `PerksVendorConstantsDocumentation.lua`
-- **PetBattleConstants** (3) -- `PetBattleConstantsDocumentation.lua`
+- **PetBattleConstants** (4) -- `PetBattleConstantsDocumentation.lua`
 - **PetBattles** (6) -- `PetBattlesDocumentation.lua`
-- **PetConstants** (10) -- `PetConstantsDocumentation.lua`
-- **PetInfo** (20) -- `PetInfoDocumentation.lua`
+- **PetConstants** (1) -- `PetConstantsDocumentation.lua`
+- **PetConstants_Shared** (8) -- `PetConstants_SharedDocumentation.lua`
+- **PetInfo** (28) -- `PetInfoDocumentation.lua`
 - **PetJournalInfo** (44) -- `PetJournalInfoDocumentation.lua`
 - **PhotoSharingUI** (17) -- `PhotoSharingUIDocumentation.lua`
 - **PingConstants** (7) -- `PingConstantsDocumentation.lua`
@@ -376,14 +395,14 @@ Regenerate with `python scripts/gen_api_index.py`.
 - **PlayerChoiceConstants** (3) -- `PlayerChoiceConstantsDocumentation.lua`
 - **PlayerDataConstants** (3) -- `PlayerDataConstantsDocumentation.lua`
 - **PlayerHousingConstants** (36) -- `PlayerHousingConstantsDocumentation.lua`
-- **PlayerInfo** (35) -- `PlayerInfoDocumentation.lua`
+- **PlayerInfo** (36) -- `PlayerInfoDocumentation.lua`
 - **PlayerInfoShared** (2) -- `PlayerInfoSharedDocumentation.lua`
-- **PlayerInteractionManager** (10) -- `PlayerInteractionManagerDocumentation.lua`
+- **PlayerInteractionManager** (11) -- `PlayerInteractionManagerDocumentation.lua`
 - **PlayerInteractionManagerConstants** (1) -- `PlayerInteractionManagerConstantsDocumentation.lua`
 - **PlayerLocation** (8) -- `PlayerLocationDocumentation.lua`
 - **PlayerMentorship** (8) -- `PlayerMentorshipDocumentation.lua`
 - **PlayerMentorshipConstants** (2) -- `PlayerMentorshipConstantsDocumentation.lua`
-- **PlayerScript** (173) -- 40 secret -- `PlayerScriptDocumentation.lua`
+- **PlayerScript** (195) -- 53 secret -- `PlayerScriptDocumentation.lua`
 - **Pony** (1) -- `PonyDocumentation.lua`
 - **PowerTypeConstants** (4) -- `PowerTypeConstantsDocumentation.lua`
 - **ProceduralSpawnConstants** (2) -- `ProceduralSpawnConstantsDocumentation.lua`
@@ -391,24 +410,25 @@ Regenerate with `python scripts/gen_api_index.py`.
 - **ProfessionSpecConstants** (9) -- `ProfessionSpecConstantsDocumentation.lua`
 - **ProfessionSpecUI** (30) -- `ProfessionSpecUIDocumentation.lua`
 - **PvPFactionConstants** (1) -- `PvPFactionConstantsDocumentation.lua`
-- **PvpInfo** (185) -- 3 secret -- `PvpInfoDocumentation.lua`
+- **PvpInfo** (186) -- 3 secret -- `PvpInfoDocumentation.lua`
 - **PvpInfoConstants** (2) -- `PvpInfoConstantsDocumentation.lua`
-- **QuestConstants** (9) -- `QuestConstantsDocumentation.lua`
+- **QuestConstants** (10) -- `QuestConstantsDocumentation.lua`
 - **QuestHubInfo** (3) -- `QuestHubInfoDocumentation.lua`
 - **QuestInfoShared** (2) -- `QuestInfoSharedDocumentation.lua`
 - **QuestInfoSystem** (10) -- `QuestInfoSystemDocumentation.lua`
 - **QuestItemUse** (2) -- `QuestItemUseDocumentation.lua`
 - **QuestLineInfo** (10) -- `QuestLineInfoDocumentation.lua`
-- **QuestLog** (117) -- `QuestLogDocumentation.lua`
+- **QuestLog** (121) -- `QuestLogDocumentation.lua`
 - **QuestOffer** (11) -- `QuestOfferDocumentation.lua`
 - **QuestRewards** (3) -- `QuestRewardsDocumentation.lua`
 - **QuestSession** (24) -- `QuestSessionDocumentation.lua`
 - **QuestSessionConstants** (2) -- `QuestSessionConstantsDocumentation.lua`
 - **QuestTaskInfo** (13) -- `QuestTaskInfoDocumentation.lua`
 - **QueueSpecific** (1) -- `QueueSpecificDocumentation.lua`
-- **RaidLocks** (4) -- `RaidLocksDocumentation.lua`
-- **RaidMarkers** (9) -- 1 secret -- `RaidMarkersDocumentation.lua`
-- **RecentAllies** (28) -- `RecentAlliesDocumentation.lua`
+- **RaidLocks** (5) -- `RaidLocksDocumentation.lua`
+- **RaidMarkerConstants** (2) -- `RaidMarkerConstantsDocumentation.lua`
+- **RaidMarkers** (10) -- 2 secret -- `RaidMarkersDocumentation.lua`
+- **RecentAllies** (29) -- `RecentAlliesDocumentation.lua`
 - **RecentAlliesConstants** (3) -- `RecentAlliesConstantsDocumentation.lua`
 - **RecruitAFriend** (39) -- `RecruitAFriendDocumentation.lua`
 - **RecruitAFriendShared** (3) -- `RecruitAFriendSharedDocumentation.lua`
@@ -426,21 +446,22 @@ Regenerate with `python scripts/gen_api_index.py`.
 - **ScrappingMachineUI** (16) -- `ScrappingMachineUIDocumentation.lua`
 - **Screen** (6) -- `ScreenDocumentation.lua`
 - **ScreenLocationConstants** (1) -- `ScreenLocationConstantsDocumentation.lua`
+- **ScribeUI** (7) -- `ScribeUIDocumentation.lua`
 - **ScriptWarnings** (2) -- `ScriptWarningsDocumentation.lua`
 - **ScriptedAnimations** (7) -- `ScriptedAnimationsDocumentation.lua`
-- **SeasonInfo** (3) -- `SeasonInfoDocumentation.lua`
+- **SeasonInfo** (4) -- `SeasonInfoDocumentation.lua`
 - **SeasonsConstants** (1) -- `SeasonsConstantsDocumentation.lua`
 - **SecondsFormatter** (36) -- `SecondsFormatterAPIDocumentation.lua`
 - **SecondsFormatterShared** (4) -- `SecondsFormatterSharedDocumentation.lua`
 - **SecretAspectConstants** (1) -- `SecretAspectConstantsDocumentation.lua`
 - **SecretPredicate** (28) -- `SecretPredicateAPIDocumentation.lua`
-- **SecretPredicates** (30) -- `SecretPredicatesDocumentation.lua`
+- **SecretPredicates** (31) -- `SecretPredicatesDocumentation.lua`
 - **SecretWrapperConstants** (1) -- `SecretWrapperConstantsDocumentation.lua`
-- **SecureTransfer** (18) -- `SecureTransferDocumentation.lua`
+- **SecureTransfer** (24) -- `SecureTransferDocumentation.lua`
 - **SettingsUtil** (5) -- `SettingsUtilDocumentation.lua`
 - **SharedScriptObjectModelLight** (1) -- `SharedScriptObjectModelLightDocumentation.lua`
 - **SharedScriptObjectUnitPositionFrame** (1) -- `SharedScriptObjectUnitPositionFrameDocumentation.lua`
-- **SharedTraits** (79) -- `SharedTraitsDocumentation.lua`
+- **SharedTraits** (85) -- `SharedTraitsDocumentation.lua`
 - **SimpleAnim** (37) -- `SimpleAnimAPIDocumentation.lua`
 - **SimpleAnimAlpha** (5) -- `SimpleAnimAlphaAPIDocumentation.lua`
 - **SimpleAnimFlipBook** (11) -- `SimpleAnimFlipBookAPIDocumentation.lua`
@@ -478,7 +499,7 @@ Regenerate with `python scripts/gen_api_index.py`.
 - **SimpleObject** (6) -- `SimpleObjectAPIDocumentation.lua`
 - **SimpleOffScreenFrame** (9) -- `SimpleOffScreenFrameAPIDocumentation.lua`
 - **SimpleRegion** (17) -- `SimpleRegionAPIDocumentation.lua`
-- **SimpleScriptRegion** (52) -- 12 secret -- `SimpleScriptRegionAPIDocumentation.lua`
+- **SimpleScriptRegion** (56) -- 12 secret -- `SimpleScriptRegionAPIDocumentation.lua`
 - **SimpleScriptRegionResizing** (14) -- 2 secret -- `SimpleScriptRegionResizingAPIDocumentation.lua`
 - **SimpleScrollFrame** (10) -- `SimpleScrollFrameAPIDocumentation.lua`
 - **SimpleSlider** (20) -- `SimpleSliderAPIDocumentation.lua`
@@ -487,7 +508,7 @@ Regenerate with `python scripts/gen_api_index.py`.
 - **SimpleTexture** (5) -- `SimpleTextureAPIDocumentation.lua`
 - **SimpleTextureBase** (53) -- `SimpleTextureBaseAPIDocumentation.lua`
 - **SimpleVectorGraphics** (5) -- `SimpleVectorGraphicsAPIDocumentation.lua`
-- **SkillInfo** (2) -- `SkillInfoDocumentation.lua`
+- **SkillInfo** (11) -- `SkillInfoDocumentation.lua`
 - **SlashCommand** (3) -- `SlashCommandDocumentation.lua`
 - **SocialConstants** (1) -- `SocialConstantsDocumentation.lua`
 - **SocialQueue** (15) -- `SocialQueueDocumentation.lua`
@@ -498,36 +519,38 @@ Regenerate with `python scripts/gen_api_index.py`.
 - **Soulbinds** (59) -- `SoulbindsDocumentation.lua`
 - **SoulbindsConstants** (6) -- `SoulbindsConstantsDocumentation.lua`
 - **Sound** (11) -- `SoundDocumentation.lua`
-- **SpecializationInfo** (43) -- 1 secret -- `SpecializationInfoDocumentation.lua`
+- **SpecializationConstants** (3) -- `SpecializationConstantsDocumentation.lua`
+- **SpecializationInfo** (48) -- 1 secret -- `SpecializationInfoDocumentation.lua`
 - **SpecializationShared** (8) -- `SpecializationSharedDocumentation.lua`
-- **Spell** (75) -- 7 secret -- `SpellDocumentation.lua`
+- **Spell** (83) -- 8 secret -- `SpellDocumentation.lua`
 - **SpellActivationOverlay** (6) -- `SpellActivationOverlayDocumentation.lua`
-- **SpellBook** (68) -- 4 secret -- `SpellBookDocumentation.lua`
+- **SpellBook** (73) -- 4 secret -- `SpellBookDocumentation.lua`
 - **SpellBookConstants** (3) -- `SpellBookConstantsDocumentation.lua`
-- **SpellConstants** (3) -- `SpellConstantsDocumentation.lua`
+- **SpellConstants** (4) -- `SpellConstantsDocumentation.lua`
 - **SpellDiminishConstants** (2) -- `SpellDiminishConstantsDocumentation.lua`
 - **SpellDiminishUI** (9) -- `SpellDiminishUIDocumentation.lua`
 - **SpellID** (2) -- `SpellIDDocumentation.lua`
 - **SpellShared** (5) -- `SpellSharedDocumentation.lua`
 - **SplashScreen** (8) -- `SplashScreenDocumentation.lua`
 - **SplashScreenConstants** (1) -- `SplashScreenConstantsDocumentation.lua`
-- **StableInfo** (22) -- `StableInfoDocumentation.lua`
-- **StorePublicUI** (4) -- `StorePublicUIDocumentation.lua`
+- **StableInfo** (25) -- `StableInfoDocumentation.lua`
+- **StorePublicUI** (6) -- `StorePublicUIDocumentation.lua`
 - **Streaming** (5) -- `StreamingDocumentation.lua`
 - **StringUtil** (16) -- `StringUtilDocumentation.lua`
 - **SummonConstants** (1) -- `SummonConstantsDocumentation.lua`
 - **SummonInfo** (8) -- `SummonInfoDocumentation.lua`
 - **SuperTrackManager** (23) -- `SuperTrackManagerDocumentation.lua`
 - **SuperTrackManagerShared** (2) -- `SuperTrackManagerSharedDocumentation.lua`
-- **System** (28) -- `SystemDocumentation.lua`
+- **SwingTimer** (1) -- `SwingTimerDocumentation.lua`
+- **System** (33) -- `SystemDocumentation.lua`
 - **SystemTime** (8) -- `SystemTimeDocumentation.lua`
 - **TTSSettings** (20) -- `TTSSettingsDocumentation.lua`
 - **TalentAndGlyphConstants** (1) -- `TalentAndGlyphConstantsDocumentation.lua`
 - **TalentConstants** (1) -- `TalentConstantsDocumentation.lua`
 - **TalkingHead** (3) -- `TalkingHeadDocumentation.lua`
-- **TargetScript** (24) -- `TargetScriptDocumentation.lua`
+- **TargetScript** (25) -- `TargetScriptDocumentation.lua`
 - **TaxiMap** (11) -- `TaxiMapDocumentation.lua`
-- **TextureUtils** (17) -- `TextureUtilsDocumentation.lua`
+- **TextureUtils** (18) -- `TextureUtilsDocumentation.lua`
 - **Threat** (3) -- `ThreatDocumentation.lua`
 - **Time** (1) -- `TimeDocumentation.lua`
 - **TimedSignalMap** (9) -- `TimedSignalMapAPIDocumentation.lua`
@@ -538,25 +561,26 @@ Regenerate with `python scripts/gen_api_index.py`.
 - **Title** (6) -- `TitleDocumentation.lua`
 - **TooltipComparison** (7) -- `TooltipComparisonDocumentation.lua`
 - **TooltipConstants** (3) -- `TooltipConstantsDocumentation.lua`
-- **TooltipInfo** (86) -- 6 secret -- `TooltipInfoDocumentation.lua`
+- **TooltipInfo** (87) -- 6 secret -- `TooltipInfoDocumentation.lua`
 - **TooltipInfoShared** (6) -- `TooltipInfoSharedDocumentation.lua`
 - **Totem** (9) -- 2 secret -- `TotemDocumentation.lua`
-- **ToyBoxInfo** (8) -- `ToyBoxInfoDocumentation.lua`
+- **ToyBoxInfo** (9) -- `ToyBoxInfoDocumentation.lua`
 - **TradeInfo** (20) -- `TradeInfoDocumentation.lua`
-- **TradeSkillUI** (109) -- `TradeSkillUIDocumentation.lua`
+- **TradeSkillUI** (111) -- `TradeSkillUIDocumentation.lua`
 - **TradeSkillUITypes** (30) -- `TradeSkillUITypesDocumentation.lua`
-- **Trainer** (6) -- `TrainerDocumentation.lua`
+- **Trainer** (9) -- `TrainerDocumentation.lua`
+- **TrainerConstants** (1) -- `TrainerConstantsDocumentation.lua`
 - **TraitConfig** (1) -- `TraitConfigDocumentation.lua`
-- **TraitConstants** (21) -- `TraitConstantsDocumentation.lua`
+- **TraitConstants** (23) -- `TraitConstantsDocumentation.lua`
 - **TransformManipulatorConstants** (5) -- `TransformManipulatorConstantsDocumentation.lua`
 - **Transmog** (28) -- `TransmogDocumentation.lua`
 - **TransmogConstants** (2) -- `TransmogConstantsDocumentation.lua`
-- **TransmogItems** (92) -- `TransmogItemsDocumentation.lua`
-- **TransmogOutfitConstants** (26) -- `TransmogOutfitConstantsDocumentation.lua`
+- **TransmogItems** (93) -- `TransmogItemsDocumentation.lua`
+- **TransmogOutfitConstants** (27) -- `TransmogOutfitConstantsDocumentation.lua`
 - **TransmogOutfitInfo** (88) -- `TransmogOutfitInfoDocumentation.lua`
-- **TransmogSets** (44) -- `TransmogSetsDocumentation.lua`
+- **TransmogSets** (45) -- `TransmogSetsDocumentation.lua`
 - **TransmogShared** (7) -- `TransmogSharedDocumentation.lua`
-- **Tutorial** (12) -- `TutorialDocumentation.lua`
+- **Tutorial** (13) -- `TutorialDocumentation.lua`
 - **UIAction** (2) -- `UIActionDocumentation.lua`
 - **UIActionConstants** (1) -- `UIActionConstantsDocumentation.lua`
 - **UIButtonShared** (1) -- `UIButtonSharedDocumentation.lua`
@@ -583,7 +607,7 @@ Regenerate with `python scripts/gen_api_index.py`.
 - **UIWidgetManagerShared** (9) -- `UIWidgetManagerSharedDocumentation.lua`
 - **URL** (3) -- `URLDocumentation.lua`
 - **UiModelSceneConstants** (2) -- `UiModelSceneConstantsDocumentation.lua`
-- **Unit** (359) -- 81 secret -- `UnitDocumentation.lua`
+- **Unit** (369) -- 84 secret -- `UnitDocumentation.lua`
 - **UnitAura** (45) -- 16 secret -- `UnitAuraDocumentation.lua`
 - **UnitAuraConstants** (2) -- `UnitAuraConstantsDocumentation.lua`
 - **UnitAuraShared** (3) -- `UnitAuraSharedDocumentation.lua`
@@ -596,17 +620,19 @@ Regenerate with `python scripts/gen_api_index.py`.
 - **UserFeedback** (3) -- `UserFeedbackDocumentation.lua`
 - **ValidateNameConstants** (2) -- `ValidateNameConstantsDocumentation.lua`
 - **Vehicle** (11) -- `VehicleDocumentation.lua`
-- **Video** (18) -- `VideoDocumentation.lua`
+- **Video** (23) -- `VideoDocumentation.lua`
 - **VignetteConstants** (2) -- `VignetteConstantsDocumentation.lua`
 - **VignetteInfo** (10) -- `VignetteInfoDocumentation.lua`
 - **VisualAlertConstants** (1) -- `VisualAlertConstantsDocumentation.lua`
-- **VoiceChat** (136) -- 20 secret -- `VoiceChatDocumentation.lua`
+- **VoiceChat** (145) -- 20 secret -- `VoiceChatDocumentation.lua`
 - **WarCampaign** (15) -- `WarCampaignDocumentation.lua`
-- **WarbandSceneInfo** (11) -- `WarbandSceneInfoDocumentation.lua`
+- **WarbandSceneInfo** (12) -- `WarbandSceneInfoDocumentation.lua`
 - **WarbandSceneInfoConstants** (1) -- `WarbandSceneInfoConstantsDocumentation.lua`
 - **WeatherConstants** (1) -- `WeatherConstantsDocumentation.lua`
 - **WeatherScript** (4) -- `WeatherScriptDocumentation.lua`
 - **WeeklyRewards** (30) -- `WeeklyRewardsDocumentation.lua`
+- **WoWHackAppearance** (2) -- `WoWHackAppearanceDocumentation.lua`
+- **WoWHackCharacterStats** (6) -- `WoWHackCharacterStatsDocumentation.lua`
 - **WorldElapsedTimerConstants** (1) -- `WorldElapsedTimerConstantsDocumentation.lua`
 - **WorldLootObject** (11) -- `WorldLootObjectDocumentation.lua`
 - **WorldSafeLocsUIInternal** (3) -- `WorldSafeLocsUIInternalDocumentation.lua`
@@ -615,7 +641,7 @@ Regenerate with `python scripts/gen_api_index.py`.
 - **WowEntitlementInfo** (4) -- `WowEntitlementInfoDocumentation.lua`
 - **WowSurvey** (4) -- `WowSurveyDocumentation.lua`
 - **WowSurveyConstants** (2) -- `WowSurveyConstantsDocumentation.lua`
-- **WowTokenUI** (17) -- `WowTokenUIDocumentation.lua`
+- **WowTokenUI** (18) -- `WowTokenUIDocumentation.lua`
 - **XMLUtil** (6) -- `XMLUtilDocumentation.lua`
 - **ZoneAbility** (4) -- `ZoneAbilityDocumentation.lua`
 - **ZoneScript** (6) -- `ZoneScriptDocumentation.lua`
