@@ -1,4 +1,4 @@
-# Addon Restrictions (build 12.1.5.70961)
+# Addon Restrictions (build 12.1.7.71138)
 
 Generated from `RestrictedActionsConstantsDocumentation.lua` and selected entries in `RestrictedActionsDocumentation.lua`.
 

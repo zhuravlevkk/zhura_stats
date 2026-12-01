@@ -1,10 +1,10 @@
-# Secret Values -- conditionally-secret API (build 12.1.5.70961)
+# Secret Values -- conditionally-secret API (build 12.1.7.71138)
 
 Functions whose return value becomes a **Secret** under the given condition. In tainted addon code you must call `issecretvalue(v)` before any comparison, arithmetic, or table-index on the result -- otherwise the game raises a Lua error.
 
 Predicate descriptions come from `SecretPredicatesDocumentation.lua`. See also `ADDON-RESTRICTIONS.md` for restriction types such as Challenge Mode (Mythic+).
 
-Total: 306 entries across 24 conditions.
+Total: 325 entries across 25 conditions.
 
 ## `SecretInActivePvPMatch` (2)
 
@@ -13,7 +13,7 @@ Total: 306 entries across 24 conditions.
 - `GetScoreInfo` -- PvpInfo (`SecretArguments`: AllowedWhenUntainted)
 - `GetScoreInfoByPlayerGuid` -- PvpInfo (`SecretArguments`: AllowedWhenUntainted)
 
-## `SecretInChatMessagingLockdown` (99)
+## `SecretInChatMessagingLockdown` (100)
 
 > Guarded APIs and events produce secret values when encounter, challenge mode, or PvP match addon restrictions are in effect, and when the player is on a communication-restricted map such as a dungeon or raid.
 
@@ -91,6 +91,7 @@ Total: 306 entries across 24 conditions.
 - `GetSearchResultLeaderInfo` -- LFGListInfo (`SecretArguments`: AllowedWhenUntainted)
 - `GetSearchResultPlayerInfo` -- LFGListInfo (`SecretArguments`: AllowedWhenUntainted)
 - `ReadyCheck` -- PartyInfo
+- `GetNextAvailableRaidTargetMarkerIndex` -- RaidMarkers (`SecretArguments`: AllowedWhenUntainted)
 - `IsRaidMarkerActive` -- RaidMarkers (`SecretArguments`: AllowedWhenUntainted)
 - `UnitIsAFK` -- Unit (`SecretArguments`: AllowedWhenUntainted)
 - `UnitIsDND` -- Unit (`SecretArguments`: AllowedWhenUntainted)
@@ -197,13 +198,19 @@ Total: 306 entries across 24 conditions.
 - `GetCombatSessionSourceFromID` -- DamageMeter (`SecretArguments`: AllowedWhenUntainted)
 - `GetCombatSessionSourceFromType` -- DamageMeter (`SecretArguments`: AllowedWhenUntainted)
 
-## `SecretWhenLossOfControlInfoRestricted` (3)
+## `SecretWhenLossOfControlInfoRestricted` (2)
 
-> Guarded APIs and events produce secret values if the subject unit is not the active player, unless they are an active spectator or commentator of a PvP match.
+> Guarded APIs and events always produce secret values, unless the active player is an active spectator or commentator of a PvP match.
 
-- `GetActiveLossOfControlDataByUnit` -- LossOfControl (`SecretArguments`: AllowedWhenUntainted)
 - `GetArenaCrowdControlInfo` -- PvpInfo (`SecretArguments`: AllowedWhenUntainted)
 - `ArenaCrowdControlSpellUpdate` -- Unit
+
+## `SecretWhenLossOfControlRestricted` (2)
+
+> Guarded APIs always produce secret values, unless the active player is an active spectator or commentator of a PvP match.
+
+- `GetActiveLossOfControlData` -- LossOfControl (`SecretArguments`: AllowedWhenUntainted)
+- `GetActiveLossOfControlDataByUnit` -- LossOfControl (`SecretArguments`: AllowedWhenUntainted)
 
 ## `SecretWhenLuaTableHasSecretKeys` (3)
 
@@ -224,11 +231,12 @@ Total: 306 entries across 24 conditions.
 - `GetTotemInfo` -- Totem (`SecretArguments`: AllowedWhenUntainted)
 - `GetTotemTimeLeft` -- Totem (`SecretArguments`: AllowedWhenUntainted)
 
-## `SecretWhenUnitAuraRestricted` (22)
+## `SecretWhenUnitAuraRestricted` (23)
 
 > Guarded APIs and events produce secret values when combat, encounter, challenge mode, or PvP match addon restrictions are in effect. Individual spells may be flagged as never or always secret, which takes priority over restrictions.
 
 - `GetSpellMaxCumulativeAuraApplications` -- Spell (`SecretArguments`: AllowedWhenTainted)
+- `IsActiveSpell` -- Spell (`SecretArguments`: AllowedWhenTainted)
 - `GetUnitAura` -- TooltipInfo (`SecretArguments`: AllowedWhenUntainted)
 - `GetUnitAuraByAuraInstanceID` -- TooltipInfo (`SecretArguments`: AllowedWhenUntainted)
 - `GetUnitBuff` -- TooltipInfo (`SecretArguments`: AllowedWhenUntainted)
@@ -263,12 +271,13 @@ Total: 306 entries across 24 conditions.
 
 - `UnitHealthMax` -- Unit (`SecretArguments`: AllowedWhenUntainted)
 
-## `SecretWhenUnitIdentityRestricted` (32)
+## `SecretWhenUnitIdentityRestricted` (35)
 
 > Guarded APIs and events produce secret values when the unit isn't player-controlled or in the party/raid. For compound tokens (eg. 'boss1target'), results are secret if any unit in the chain fails this.
 
 - `GetUnitCriteriaProgressValues` -- ScenarioInfo (`SecretArguments`: AllowedWhenUntainted)
 - `GetInspectSpecialization` -- SpecializationInfo (`SecretArguments`: AllowedWhenUntainted)
+- `IsActiveSpell` -- Spell (`SecretArguments`: AllowedWhenTainted)
 - `PartyKill` -- Unit
 - `PlayerSoftInteractChanged` -- Unit
 - `UnitClass` -- Unit (`SecretArguments`: AllowedWhenUntainted)
@@ -281,6 +290,7 @@ Total: 306 entries across 24 conditions.
 - `UnitGUID` -- Unit (`SecretArguments`: AllowedWhenUntainted)
 - `UnitGroupRolesAssigned` -- Unit (`SecretArguments`: AllowedWhenUntainted)
 - `UnitGroupRolesAssignedEnum` -- Unit (`SecretArguments`: AllowedWhenUntainted)
+- `UnitHasEffectivelyTankAura` -- Unit (`SecretArguments`: AllowedWhenUntainted)
 - `UnitHonorLevel` -- Unit (`SecretArguments`: AllowedWhenUntainted)
 - `UnitInRaid` -- Unit (`SecretArguments`: AllowedWhenUntainted)
 - `UnitIsGroupAssistant` -- Unit (`SecretArguments`: AllowedWhenUntainted)
@@ -295,6 +305,7 @@ Total: 306 entries across 24 conditions.
 - `UnitPVPName` -- Unit (`SecretArguments`: AllowedWhenUntainted)
 - `UnitPhaseReason` -- Unit (`SecretArguments`: AllowedWhenUntainted)
 - `UnitRace` -- Unit (`SecretArguments`: AllowedWhenUntainted)
+- `UnitResistance` -- Unit (`SecretArguments`: AllowedWhenUntainted)
 - `UnitSex` -- Unit (`SecretArguments`: AllowedWhenUntainted)
 - `UnitSexBase` -- Unit (`SecretArguments`: AllowedWhenUntainted)
 - `UnitTokenFromGUID` -- Unit (`SecretArguments`: AllowedWhenTainted)
@@ -357,22 +368,26 @@ Total: 306 entries across 24 conditions.
 - `UnitSpellcastStop` -- Unit
 - `UnitSpellcastSucceeded` -- Unit
 
-## `SecretWhenUnitStatsRestricted` (50)
+## `SecretWhenUnitStatsRestricted` (64)
 
 > Guarded APIs and events produce secret values when access to unit stats would generally produce secret values.
 
 > **Related:** `SecretWhenUnitAuraRestricted`: Guarded APIs and events produce secret values when combat, encounter, challenge mode, or PvP match addon restrictions are in effect. Individual spells may be flagged as never or always secret, which takes priority over restrictions.
 
+- `GetArmorPenetration` -- PlayerScript
 - `GetAttackPowerForStat` -- PlayerScript (`SecretArguments`: AllowedWhenUntainted)
 - `GetAvoidance` -- PlayerScript
 - `GetBlockChance` -- PlayerScript
 - `GetCombatRating` -- PlayerScript (`SecretArguments`: AllowedWhenUntainted)
 - `GetCombatRatingBonus` -- PlayerScript (`SecretArguments`: AllowedWhenUntainted)
 - `GetCritChance` -- PlayerScript
+- `GetCritChanceFromStat` -- PlayerScript (`SecretArguments`: AllowedWhenUntainted)
 - `GetDodgeChance` -- PlayerScript
 - `GetDodgeChanceFromAttribute` -- PlayerScript
 - `GetExpertise` -- PlayerScript
 - `GetExpertisePercent` -- PlayerScript
+- `GetGlancingBlowChance` -- PlayerScript (`SecretArguments`: AllowedWhenUntainted)
+- `GetGlancingBlowPenalty` -- PlayerScript (`SecretArguments`: AllowedWhenUntainted)
 - `GetHaste` -- PlayerScript
 - `GetHitModifier` -- PlayerScript
 - `GetLifesteal` -- PlayerScript
@@ -380,24 +395,33 @@ Total: 306 entries across 24 conditions.
 - `GetMastery` -- PlayerScript
 - `GetMasteryEffect` -- PlayerScript
 - `GetMeleeHaste` -- PlayerScript
+- `GetMeleeHitChanceTakenModifier` -- PlayerScript
 - `GetModResilienceDamageReduction` -- PlayerScript
+- `GetOffhandHitModifier` -- PlayerScript
 - `GetOverrideAPBySpellPower` -- PlayerScript
 - `GetOverrideSpellPowerByAP` -- PlayerScript
 - `GetParryChance` -- PlayerScript
 - `GetParryChanceFromAttribute` -- PlayerScript
+- `GetPetCritChance` -- PlayerScript
+- `GetPetDodgeChance` -- PlayerScript
+- `GetPetHitChanceModifier` -- PlayerScript
 - `GetPetMeleeHaste` -- PlayerScript
 - `GetPetSpellBonusDamage` -- PlayerScript
+- `GetPetSpellHitChanceModifier` -- PlayerScript
 - `GetPowerRegen` -- PlayerScript
 - `GetPowerRegenForPowerType` -- PlayerScript (`SecretArguments`: AllowedWhenUntainted)
 - `GetPvpPowerDamage` -- PlayerScript
 - `GetPvpPowerHealing` -- PlayerScript
+- `GetRangedAttackPowerForStat` -- PlayerScript (`SecretArguments`: AllowedWhenUntainted)
 - `GetRangedCritChance` -- PlayerScript
 - `GetRangedHaste` -- PlayerScript
+- `GetRangedHitModifier` -- PlayerScript
 - `GetShieldBlock` -- PlayerScript
 - `GetSpeed` -- PlayerScript
 - `GetSpellBonusDamage` -- PlayerScript (`SecretArguments`: AllowedWhenUntainted)
 - `GetSpellBonusHealing` -- PlayerScript
 - `GetSpellCritChance` -- PlayerScript
+- `GetSpellCritChanceFromStat` -- PlayerScript (`SecretArguments`: AllowedWhenUntainted)
 - `GetSpellHitModifier` -- PlayerScript
 - `GetSpellPenetration` -- PlayerScript
 - `GetSturdiness` -- PlayerScript
@@ -408,6 +432,7 @@ Total: 306 entries across 24 conditions.
 - `UnitAttackPower` -- Unit (`SecretArguments`: AllowedWhenUntainted)
 - `UnitAttackSpeed` -- Unit (`SecretArguments`: AllowedWhenUntainted)
 - `UnitDamage` -- Unit (`SecretArguments`: AllowedWhenUntainted)
+- `UnitDefenseSkill` -- Unit (`SecretArguments`: AllowedWhenUntainted)
 - `UnitRangedAttackPower` -- Unit (`SecretArguments`: AllowedWhenUntainted)
 - `UnitRangedDamage` -- Unit (`SecretArguments`: AllowedWhenUntainted)
 - `UnitSpellHaste` -- Unit (`SecretArguments`: AllowedWhenUntainted)
