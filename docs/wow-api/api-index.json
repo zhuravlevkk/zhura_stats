@@ -1,5 +1,5 @@
 {
- "version": "12.1.7.71263",
+ "version": "12.1.7.71319",
  "secret_predicates": {
   "RequiresComparableUnitTokens": {
    "type": "Precondition",
@@ -185625,6 +185625,22 @@
      "secret_flags": [],
      "secret_args": null,
      "documentation": "Amount of incoming heals across all units with potential reductions from heal absorb effects included.",
+     "arguments": [],
+     "returns": [],
+     "payload": []
+    }
+   ]
+  },
+  "UnitPredicates": {
+   "file": "UnitPredicatesDocumentation.lua",
+   "entries": [
+    {
+     "name": "RequiresPlayerPositionAccess",
+     "type": "Precondition",
+     "literal_name": null,
+     "secret_flags": [],
+     "secret_args": null,
+     "documentation": "Guarded APIs return no values if access to the player's position on the current map is restricted.",
      "arguments": [],
      "returns": [],
      "payload": []
