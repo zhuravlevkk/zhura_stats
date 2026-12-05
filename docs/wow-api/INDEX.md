@@ -1,7 +1,7 @@
-# WoW API Index (build 12.1.7.71263)
+# WoW API Index (build 12.1.7.71319)
 
-Generated from a `wow-ui-source` clone on 2026-12-04 02:39 UTC.
-Systems: 629 | Functions/events: 10756 | Conditionally-secret entries: 325
+Generated from a `wow-ui-source` clone on 2026-12-05 09:56 UTC.
+Systems: 630 | Functions/events: 10757 | Conditionally-secret entries: 325
 
 Regenerate with `python scripts/gen_api_index.py`.
 
@@ -614,6 +614,7 @@ Regenerate with `python scripts/gen_api_index.py`.
 - **UnitConstants** (6) -- `UnitConstantsDocumentation.lua`
 - **UnitHealPredictionCalculator** (36) -- `UnitHealPredictionCalculatorAPIDocumentation.lua`
 - **UnitHealPredictionCalculatorShared** (9) -- `UnitHealPredictionCalculatorSharedDocumentation.lua`
+- **UnitPredicates** (1) -- `UnitPredicatesDocumentation.lua`
 - **UnitRole** (9) -- 1 secret -- `UnitRoleDocumentation.lua`
 - **UnitSexConstants** (1) -- `UnitSexConstantsDocumentation.lua`
 - **UnitShared** (2) -- `UnitSharedDocumentation.lua`
