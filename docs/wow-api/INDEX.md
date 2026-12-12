@@ -1,6 +1,6 @@
-# WoW API Index (build 12.1.7.71401)
+# WoW API Index (build 12.1.7.71423)
 
-Generated from a `wow-ui-source` clone on 2026-12-11 17:19 UTC.
+Generated from a `wow-ui-source` clone on 2026-12-12 16:13 UTC.
 Systems: 630 | Functions/events: 10757 | Conditionally-secret entries: 325
 
 Regenerate with `python scripts/gen_api_index.py`.
