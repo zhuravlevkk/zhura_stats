@@ -1,5 +1,5 @@
 {
- "version": "12.1.7.71423",
+ "version": "12.1.7.71535",
  "secret_predicates": {
   "RequiresComparableUnitTokens": {
    "type": "Precondition",
@@ -13979,6 +13979,29 @@
      "returns": [
       {
        "name": "isOnSameRealm",
+       "type": "bool",
+       "nilable": false
+      }
+     ],
+     "payload": []
+    },
+    {
+     "name": "IsSelf",
+     "type": "Function",
+     "literal_name": null,
+     "secret_flags": [],
+     "secret_args": "AllowedWhenUntainted",
+     "documentation": null,
+     "arguments": [
+      {
+       "name": "bnetAccountID",
+       "type": "number",
+       "nilable": false
+      }
+     ],
+     "returns": [
+      {
+       "name": "isSelf",
        "type": "bool",
        "nilable": false
       }
