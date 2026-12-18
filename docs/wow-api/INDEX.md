@@ -1,7 +1,7 @@
-# WoW API Index (build 12.1.7.71423)
+# WoW API Index (build 12.1.7.71535)
 
-Generated from a `wow-ui-source` clone on 2026-12-17 07:54 UTC.
-Systems: 630 | Functions/events: 10757 | Conditionally-secret entries: 325
+Generated from a `wow-ui-source` clone on 2026-12-18 07:30 UTC.
+Systems: 630 | Functions/events: 10758 | Conditionally-secret entries: 325
 
 Regenerate with `python scripts/gen_api_index.py`.
 
@@ -61,7 +61,7 @@ Regenerate with `python scripts/gen_api_index.py`.
 - **BarberShop** (37) -- `BarberShopDocumentation.lua`
 - **BarberShopInternal** (2) -- `BarberShopInternalDocumentation.lua`
 - **Base** (1) -- `BaseDocumentation.lua`
-- **BattleNet** (42) -- `BattleNetDocumentation.lua`
+- **BattleNet** (43) -- `BattleNetDocumentation.lua`
 - **BattleNetShared** (2) -- `BattleNetSharedDocumentation.lua`
 - **BattlePet** (27) -- `BattlePetDocumentation.lua`
 - **BattlePetConstants** (4) -- `BattlePetConstantsDocumentation.lua`
